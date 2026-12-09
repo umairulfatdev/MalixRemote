@@ -50,3 +50,9 @@ desktop.ini
 *.backup
 *.backup-*
 *.old
+# ===== Large Files =====
+*.exe
+*.dll
+*.pdb
+*.zip
+*.rar
