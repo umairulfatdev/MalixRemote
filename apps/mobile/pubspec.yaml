@@ -1,0 +1,26 @@
+name: malix_remote
+description: "MALIX REMOTE — Advanced Remote Management Platform"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  web_socket_channel: ^3.0.1
+  shared_preferences: ^2.3.2
+  mobile_scanner: ^7.5.0
+  file_picker: ^13.4.1
+  http: ^1.6.0
+  flutter_webrtc: ^1.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

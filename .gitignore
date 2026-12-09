@@ -1,0 +1,52 @@
+# ===== Node.js =====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===== Environment & Secrets =====
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# ===== Data (device tokens, history) =====
+apps/server/data/state.json
+apps/server/data/*.tmp
+
+# ===== .NET =====
+bin/
+obj/
+*.user
+*.suo
+
+# ===== Flutter / Dart =====
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+*.iml
+.idea/
+.vscode/
+
+# ===== Android =====
+apps/mobile/android/.gradle/
+apps/mobile/android/local.properties
+apps/mobile/android/app/debug/
+apps/mobile/android/app/release/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Backups =====
+*.backup
+*.backup-*
+*.old
